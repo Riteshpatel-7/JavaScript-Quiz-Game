@@ -1,0 +1,124 @@
+body{
+    background-color: #CCE2C2;
+    font-weight: 600;
+}
+
+.container{
+    width: 100vw;
+    min-height: 92vh;
+    margin-bottom: 8vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+header{
+    width: 80%;
+    max-width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 1rem;
+}
+
+header>.logo{
+    width: 200px;
+}
+
+header>.volume{
+    width: 40px;
+}
+
+main{
+    width: 80%;
+    max-width: 1300px;
+}
+
+.quiz-number,.timer,.quiz,.options{
+    margin-bottom: 1rem;
+}
+
+.quiz-number>.ele,.timer>.ele{
+    width: max-content;
+    background-color: #FEC33D;
+    font-size: 1.4rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    margin-left: auto;
+}
+
+.quiz{
+    background-color: rgba(255, 255, 255, 0.667);
+    padding: 2rem 1rem;
+    box-shadow: 6px 6px 1px rgba(255, 255, 255, 0.31);
+    border-radius: 8px;
+    overflow-wrap: break-word;
+}
+
+.timer>.ele{
+    background-image: linear-gradient(to bottom, #02a40aa5 0%, #02a40aa4 10%, #02A409 10%, #02A409 90%, #02a40aa5 90%);
+    color: white;
+}
+
+.options{
+    background-color: rgba(255, 255, 255, 0.667);
+    box-shadow: 8px 8px 1px rgba(255, 255, 255, 0.31);
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-wrap: break-word;
+}
+
+.option{
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border: 2px solid gray;
+    border-radius: 6px;
+    position: relative;
+}
+
+.option img{
+    position: absolute;
+    right: 1rem;
+    display: none;
+}
+
+.next>.ele{
+    width: max-content;
+    color: #02A409;
+    font-size: 1.4rem;
+    font-weight: 600;
+    font-family: inherit;
+    margin-top: 32px;
+    margin-left: auto;
+    display: block;
+    background-color: transparent;
+    border: none;
+}
+
+.next>.ele:active{
+    transform: scale(0.95);
+}
+
+.right .r,.wrong .w{
+    display: inline-block;
+}
+
+.reduce-opacity{
+    opacity: 0.5;
+}
+
+@media (max-width: 500px){
+    .option{
+        padding: 0.5rem;
+    }
+    .quiz{
+        padding: 1.4rem 1rem;
+    }
+    header>.logo{
+        width: 120px;
+    }
+    
+    header>.volume{
+        width: 22px;
+    }
+}
